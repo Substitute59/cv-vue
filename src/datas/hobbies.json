@@ -1,0 +1,46 @@
+{
+    "hobbies": [
+        {
+            "icon": "mdi-book-open-blank-variant-outline",
+            "name": {
+                "en": "Reading\n(Fantasy, SF, Horror, Thriller, Manga, ...)",
+                "fr": "Lecture\n(Fantasy, SF, Horreur, Thriller, Manga, ...)"
+            }
+        },
+        {
+            "icon": "mdi-run",
+            "name": {
+                "en": "Sport\n(Football, Running, Cycling, Swimming, Bodybuilding)",
+                "fr": "Sport\n(Football, Course à pied, Vélo, Natation, Musculation)"
+            }
+        },
+        {
+            "icon": "mdi-television",
+            "name": {
+                "en": "TV Series / Animes",
+                "fr": "Séries TV / Animes"
+            }
+        },
+        {
+            "icon": "mdi-headphones",
+            "name": {
+                "en": "Music\n(Rock, Metal)",
+                "fr": "Musique\n(Rock, Metal)"
+            }
+        },
+        {
+            "icon": "mdi-image",
+            "name": {
+                "en": "Graphic design\n(Photoshop, Daz 3D)",
+                "fr": "Graphisme\n(Photoshop, Daz 3D)"
+            }
+        },
+        {
+            "icon": "mdi-puzzle",
+            "name": {
+                "en": "Puzzles",
+                "fr": "Puzzles"
+            }
+        }
+    ]
+}

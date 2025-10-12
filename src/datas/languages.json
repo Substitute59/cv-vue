@@ -1,0 +1,32 @@
+{
+    "languages": [
+        {
+            "name": "Français",
+            "level": {
+                "fr": "Langue maternelle",
+                "en": "Native language"
+            }
+        },
+        {
+            "name": "English",
+            "level": {
+                "fr": "Intermédiaire B2",
+                "en": "Intermediate B2"
+            }
+        },
+        {
+            "name": "Deutsch",
+            "level": {
+                "fr": "Notions de base",
+                "en": "Basic notions"
+            }
+        },
+        {
+            "name": "日本語",
+            "level": {
+                "fr": "Notions de base",
+                "en": "Basic notions"
+            }
+        }
+    ]
+}

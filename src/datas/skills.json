@@ -1,0 +1,92 @@
+{
+    "skills": [
+        {
+            "label": {
+                "en": "Languages",
+                "fr": "Langages"
+            },
+            "values": {
+                "HTML": 100,
+                "CSS": 100,
+                "JavaScript": 90,
+                "TypeScript": 60,
+                "Node.js": 60,
+                "PHP": 50,
+                "SQL (MySQL, PostgreSQL)": 90,
+                "NoSQL (MongoDB)": 70,
+                "GraphQL (Apollo)": 20,
+                "Flutter / Dart": 20
+            }
+        },
+        {
+            "label": {
+                "en": "Frameworks",
+                "fr": "Frameworks"
+            },
+            "values": {
+                "React": 80,
+                "Vue.js": 50,
+                "Angular": 40,
+                "Express": 60,
+                "Bootstrap": 90,
+                "jQuery": 100,
+                "Tailwind CSS": 90,
+                "Chakra UI": 70,
+                "Symfony": 15,
+                "Laravel": 15
+            }
+        },
+        {
+            "label": {
+                "en": "Tools",
+                "fr": "Outils"
+            },
+            "values": {
+                "Webpack / Parcel / Vite": 80,
+                "VS Code": 100,
+                "Postman": 80,
+                "Photoshop": 60,
+                "Figma": 40
+            }
+        },
+        {
+            "label": {
+                "en": "CMS",
+                "fr": "CMS"
+            },
+            "values": {
+                "WordPress": 90,
+                "Joomla": 50,
+                "Drupal": 30,
+                "SPIP" : 20
+            }
+        },
+        {
+            "label": {
+                "en": "E-commerce",
+                "fr": "E-commerce"
+            },
+            "values": {
+                "Salesforce Commerce Cloud (SFCC / Demandware)": 90,
+                "Magento": 50,
+                "PrestaShop": 40,
+                "WooCommerce": 70
+            }
+        },
+        {
+            "label": {
+                "en": "Environment & Collaboration",
+                "fr": "Environnement & Collaboration"
+            },
+            "values": {
+                "GitHub / GitLab / Bitbucket": 90,
+                "Atlassian (Jira, Confluence)": 90,
+                "Agile / Scrum": 70,
+                "CI/CD (Jenkins, GitHub Actions)": 40,
+                "Docker": 30,
+                "Kubernetes": 20,
+                "AWS": 20
+            }
+        }
+    ]
+}

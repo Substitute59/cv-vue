@@ -1,0 +1,227 @@
+{
+    "experiences" : [
+        {
+            "company": "OSF Digital",
+            "position": {
+                "en": "Senior Frontend Developer / Full Stack Developer | Salesforce Commerce Cloud, JavaScript",
+                "fr": "Développeur front-end senior / Développeur Full Stack | Salesforce Commerce Cloud, JavaScript"
+            },
+            "date": {
+                "en": "March 2021 - November 2025",
+                "fr": "Mars 2021 - Novembre 2025"
+            },
+            "missions": {
+                "en" : [
+                    "Managing a team of front-end developers",
+                    "Technical analysis of Front-end environments",
+                    "Support for Junior Front-End developers",
+                    "Code review: reviewing Pull/Merge Requests",
+                    "Agile methodology (Demo/retro, Sprint planning -poker planning-, Daily meeting, ...)",
+                    "Implementation of the Front-end architecture of projects (headless, pwa-kit, composable storefront)",
+                    "Setting up build tools (webpack, Jenkins, GitHub hooks)",
+                    "Fullstack javascript/react development",
+                    "Responsive user interface integration",
+                    "Integration of external services via API",
+                    "JavaScript development (plugins, components, actions, services, interactions, server/api request, ...)"
+                ],
+                "fr": [
+                    "Gestion d'une équipe de développeurs front-end",
+                    "Analyses techniques des environnements Front-end",
+                    "Support de développeurs Front-End Junior",
+                    "Code review : relecture de Pull/Merge Requests",
+                    "Méthodologie agile (Démo/rétro, Sprint planning -poker planning-, Daily meeting, ...)",
+                    "Mise en place de l'architecture Front-end des projets (headless, pwa-kit, composable storefront)",
+                    "Mise en place des outils de build (webpack, Jenkins, GitHub hooks)",
+                    "Développement fullstack javascript/react",
+                    "Intégration d'interface utilisateur responsive",
+                    "Intégration de services externes via API",
+                    "Développement javascript (plugins, components, actions, services, interactions, server/api request, ...)"
+                ]
+            },
+            "mode": "TMA / Build",
+            "platforms": {
+                "primary": "Salesforce Commerce Cloud (Demandware)",
+                "secondary": "PWA-kit (ReactJs)"
+            },
+            "clients": [
+                "Reedoo",
+                "GoSport",
+                "Sarenza",
+                "Monoprix",
+                "Vilebrequin",
+                "Baccarat"
+            ]
+        },
+        {
+            "company": "Labo web",
+            "position": {
+                "en": "Freelance - Web developer/integrator",
+                "fr": "Freelance - Développeur/intégrateur web"
+            },
+            "date": {
+                "en": "November 2010 - Present",
+                "fr": "Novembre 2010 - Aujourd’hui"
+            },
+            "missions": {
+                "en": [
+                    "Website creation with WordPress",
+                    "Technology watch / benchmarking",
+                    "Testing on front-end technologies in general (frameworks, headless CMS, npm packages, ...)"
+                ],
+                "fr": [
+                    "Création de sites sous WordPress",
+                    "Veille technologique / bench",
+                    "Tests sur les technologies front de manière générale (frameworks, CMS headless, packages npm, ...)"
+                ]
+            },
+            "mode": "Freelance",
+            "platforms": {
+                "primary": "WordPress",
+                "secondary": "Prestashop"
+            },
+            "clients": [
+                "PME/PMI",
+                "Artisans",
+                "Commerçants",
+                "Associations"
+            ]
+        },
+        {
+            "company": "Itelios / Capgemini",
+            "position": {
+                "en": "Senior Frontend Developer / Full Stack Developer | Salesforce Commerce Cloud, JavaScript",
+                "fr": "Développeur front-end senior / Développeur Full Stack | Salesforce Commerce Cloud, JavaScript"
+            },
+            "date": {
+                "en": "July 2016 - February 2021",
+                "fr": "Juillet 2016 - Février 2021"
+            },
+            "missions": {
+                "en" : [
+                    "Fullstack javascript development",
+                    "Responsive user interface integration",
+                    "Integration of external services via API",
+                    "Technical analysis of Front-end environments",
+                    "Implementation of the Front-end architecture of projects",
+                    "Setting up build tools (gulp, NPM scripts, webpack)",
+                    "JavaScript development (plugins, components, actions, services, interactions, server/api request, ...)",
+                    "Support for Junior Front-End developers",
+                    "Code review: reviewing Pull/Merge Requests",
+                    "Agile methodology (Demo/retro, Sprint planning -poker planning-, Daily meeting, ...)"
+                ],
+                "fr": [
+                    "Développement fullstack javascript",
+                    "Intégration d'interface utilisateur responsive",
+                    "Intégration de services externes via API",
+                    "Analyses techniques des environnements Front-end",
+                    "Mise en place de l'architecture Front-end des projets",
+                    "Mise en place des outils de build (gulp, NPM scripts, webpack)",
+                    "Développement javascript (plugins, components, actions, services, interactions, server/api request, ...)",
+                    "Support de développeur Front-End Junior",
+                    "Code review : relecture de Pull/Merge Requests",
+                    "Méthodologie agile (Démo/rétro, Sprint planning -poker planning-, Daily meeting, ...) "
+                ]
+            },
+            "mode": "TMA / Build",
+            "platforms": {
+                "primary": "Salesforce Commerce Cloud (Demandware)",
+                "secondary": "Magento, Proximis"
+            },
+            "clients": [
+                "Kering",
+                "San Marina",
+                "Minelli",
+                "Cosmoparis",
+                "Foxhead",
+                "Delsey",
+                "Loewe"
+            ]
+        },
+        {
+            "company": "Altima / Accenture Song",
+            "position": {
+                "en": "Front-end Developer",
+                "fr": "Développeur front-end"
+            },
+            "date": {
+                "en": "April 2014 - July 2016",
+                "fr": "Avril 2014 - Juillet 2016"
+            },
+            "missions": {
+                "en": [
+                    "Responsive user interface integration",
+                    "Integration of external services via API",
+                    "Technical analysis of Front-end environments",
+                    "Implementation of the Front-end architecture of projects",
+                    "Setting up build tools (grunt, gulp)",
+                    "Development of internal tools to test various JS frameworks (AngularJS, ReactJS, Vue.js, ...)"
+                ],
+                "fr": [
+                    "Intégration d'interface utilisateur responsive",
+                    "Intégration de services externes via API",
+                    "Analyses techniques des environnements Front-end",
+                    "Mise en place de l'architecture Front-end des projets",
+                    "Mise en place des outils de build (grunt, gulp)",
+                    "Développement d'outils internes pour tester les différents frameworks JS (AngularJS, ReactJS, Vue.js, ...)"
+                ]
+            },
+            "mode": "TMA / Build",
+            "platforms": {
+                "primary": "Magento",
+                "secondary": "Hybris, Kentico, Commerce server, .NET MVC"
+            },
+            "clients": [
+                "Phildar",
+                "DPAM",
+                "Nicolas",
+                "Grand Optical",
+                "Générale d'Optique",
+                "Cora",
+                "3 Suisses"
+            ]
+        },
+        {
+            "company": "Insitaction",
+            "position": {
+                "en": "Web Developer / Integrator",
+                "fr": "Développeur / Intégrateur web"
+            },
+            "date": {
+                "en": "September 2007 - November 2013",
+                "fr": "Septembre 2007 - Novembre 2013"
+            },
+            "missions": {
+                "en": [
+                    "Custom PHP / MySQL development",
+                    "Responsive user interface integration",
+                    "Emailing integration",
+                    "Integration of external services via API",
+                    "JavaScript for visual interactions (jQuery, DOM manipulation, Ajax)",
+                    "Implementation of the Front-end architecture of projects",
+                    "Managing a small team of integrators"
+                ],
+                "fr": [
+                    "Développement PHP / MySQL spécifique",
+                    "Intégration d'interface utilisateur responsive",
+                    "Intégration d'emailing",
+                    "Intégration de services externes via API",
+                    "Utilisation de javascript pour créer les \"interactions visuelles\" (jQuery, manipulation de DOM, Ajax)",
+                    "Mise en place de l'architecture Front-end des projets",
+                    "Management d'une petite équipe d'intégrateurs"
+                ]
+            },
+            "mode": "TMA / Build",
+            "platforms": {
+                "primary": "Magento, Prestashop, Wordpress",
+                "secondary": "Joomla, SPIP"
+            },
+            "clients": [
+                "Decathlon",
+                "Flunch traiteur",
+                "Finaref",
+                "L'orangerie",
+                "Primevère"
+            ]
+        }
+    ]
+}

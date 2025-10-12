@@ -1,0 +1,60 @@
+{
+    "entries": [
+        {
+            "title": {
+                "en": "AFPA de Dunkerque - Level III State Degree, Computer Development",
+                "fr": "AFPA de Dunkerque - Diplôme d'état de niveau III, Développement informatique"
+            },
+            "subtitle": {
+                "en": "Degree obtained in 2017",
+                "fr": "Diplôme obtenu en 2017"
+            },
+            "description": {
+                "en": "Specify a computer application\nDesign a computer application technically\nProgram a computer application",
+                "fr": "Spécifier une application informatique\nConcevoir techniquement une application informatique\nProgrammer une application informatique"
+            }
+        },
+        {
+            "title": {
+                "en": "Salesforce Certified B2C Commerce Cloud Developer",
+                "fr": "Certifié Développeur Salesforce B2C Commerce Cloud"
+            },
+            "subtitle": {
+                "en": "Certification obtained in December 2021",
+                "fr": "Certification obtenue en Décembre 2021"
+            },
+            "description": {
+                "en": "Experienced as full-stack developers for Salesforce B2C Commerce Digital",
+                "fr": "Expérimenté en tant que développeur full-stack pour Salesforce B2C Commerce Digital"
+            }
+        },
+        {
+            "title": {
+                "en": "General English - EF Level 11",
+                "fr": "General English - EF Niveau 11"
+            },
+            "subtitle": {
+                "en": "Test passed in January 2021",
+                "fr": "Test passé en Janvier 2021"
+            },
+            "description": {
+                "en": "Upper Intermediate - CEFR Level B2",
+                "fr": "Upper Intermediate - CEFR Niveau B2"
+            }
+        },
+        {
+            "title": {
+                "en": "Diverse trainings",
+                "fr": "Formations diverses"
+            },
+            "subtitle": {
+                "en": "In center or self-training",
+                "fr": "En centre ou en auto-formation"
+            },
+            "description": {
+                "en": "Node.js, Angular, Prestashop, Proximis, Symfony, Ruby on Rails\nSelf-training on OpenClassrooms, Udemy, ...",
+                "fr": "Node.js, Angular, Prestashop, Proximis, Symfony, Ruby on Rails\nAuto-formation sur OpenClassrooms, Udemy, ..."
+            }
+        }
+    ]
+}
