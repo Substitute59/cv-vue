@@ -40,7 +40,7 @@ export default defineConfig({
       },
     }),
   ],
-  base: '/cv-react/',
+  base: '/cv-vue/',
   optimizeDeps: {
     exclude: [
       'vuetify',
